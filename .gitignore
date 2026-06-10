@@ -1,0 +1,23 @@
+# Dane wejściowe — mogą zawierać dane osobowe pacjentów/personelu
+*.csv
+*.CSV
+
+# Wygenerowane protokoły — zawierają dane pacjentów
+Wygenerowane_Protokoly/
+
+# Artefakty budowania
+build/
+dist/
+release/
+*.spec.bak
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Systemy operacyjne
+.DS_Store
+Thumbs.db

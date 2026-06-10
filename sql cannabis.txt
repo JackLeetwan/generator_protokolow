@@ -1,0 +1,11 @@
+select s.nrsrc, t.nazwa, k.seria, k.datwz, s.ilosp, s.mnzlr, s.jdnlr, s.datsp, s.gdzsp, p.nazwu
+from sprz s, kzak k, towr t, pers p
+where s.id<>0 and s.bufor=0
+and t.nazwa LIKE 'Cann%'
+and s.id_spr=p.id and s.idfirm=p.idfirm
+and s.idkzak=k.id and s.idfirm=k.idfirm
+and s.wskus=0 and s.bufor=0
+and s.idtowr=t.id and s.idfirm=t.idfirm
+and k.id=s.idkzak
+and s.datsp between :DATAOD and :DATADO
+order by s.datsp desc
